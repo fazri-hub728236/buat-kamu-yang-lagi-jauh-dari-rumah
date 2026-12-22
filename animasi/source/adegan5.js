@@ -50,20 +50,25 @@ function meja(g,t){const u=ease((t-52.75)/.75),v=sine((t-53.7)/2),C=hh(mkc(lerp(
   for(let i=0;i<7;i++){const x=W+260-((t*760*(1+.4*sR(i,99))+i*300)%1700);kertas(g,x,(i%3?1270:330)+(i%3?420:150)*sR(i,100)+60*Math.sin(t*2+i),130+110*sR(i,101),.5*Math.sin(t+i),Math.cos(t*3.2+i),i%8,.92,.15)}
   debu(g,t,20,[255,214,150],.5);hangat(g,.36);vig(g,.55)}
 // ---------- 55.9-58.4 slower steps ----------
-function langkah(g,t){const u=t-55.8,v=lerp(.62,.34,sm(u/2.2)),X=lerp(-.4,.62,sine(u/2.9)),C=hh(mkc(X*.75+.1,lerp(.95,1.2,sine(u/2.4)),lerp(-1.75,-2.05,sine(u/2.4)),lerp(1085,1000,sine(u/2.4)),1500),t),h=HARI.senja;
-  halaman(g,C,t,h,{sx:830-C.x*20,sy:120,sr:96});for(const[x,z]of[[-6,14],[-2.5,18],[3.2,15],[7,19]])pohon(g,C,x,z,4.6,t,[206,110,76]);
-  floor(g,C,-20,20,-3,3,'#c08064');floor(g,C,-20,20,.1,2.0,'#e0a27c');rumah(g,C,-5.4,6.5,t,{pal:PAL.senja,lit:.8});pagar(g,C,-12,14,3.5,'#cf9480',.7);rumput(g,C,t,2.8,'#a07a50',40,.24,5);
-  const {B,I,A}=kel(1),ph=u*TAU*v/1.0,step=Math.sin(ph),sh=(x,z,w,l)=>poly(g,C,[[x-w,.004,z],[x+w,.004,z],[x+w-l,.004,z-1.9],[x-w*1.6-l,.004,z-1.9]],'rgba(96,38,66,.42)');
-  sh(X-.05,1.1,.15,1.5);sh(X+.5,1.05,.13,1.5);sh(X-.7,1.2,.1,1.5);
-  // Bapak with a cane, Ibu holding the arm, the grown sibling a little behind
-  at(g,C,X-1.35,0,2.2,g=>fig(g,A,{h:1.02,d:1,v:v,L:[-.1,-.9]},t));
-  at(g,C,X+.5,0,1.15,g=>{fig(g,I,{h:.93,d:.7,v:v*.8,ph:1,tilt:.1,hy:.03,L:[-.26,-1.0]},t)});
-  at(g,C,X+.02,0,1.05,g=>{const cx=.36+.1*step;g.save();g.translate(0,-.8);g.rotate(.09);g.translate(0,.8);fig(g,B,{h:.95,d:.8,v:v*.8,tilt:.12,hx:.03,hy:.04,R:[cx-.04,-.84],L:[-.16,-.9]},t);g.restore();st(g,.035,'#6a3440',[[cx,-.8],[cx+.05+.03*step,-.01]]);g.strokeStyle='#6a3440';g.lineWidth=.035;g.beginPath();g.arc(cx-.05,-.81,.05,Math.PI,TAU);g.stroke()});
-  const P=walkP(ph+.6,.62);P.neck[1]+=.01;P.ht=.12;P.ex=.075;P.ra=[[.16,-1.15],[.34,-1.05]];P.lf=1;
-  hero3(g,C,X-.52,0,1.15,P,t,{mouth:-.25,sad:1,blink:blinkK(t),dim:.3,aura:.14,rims:[[.9,-1.5,[255,196,120],.5,.9]],shade:[[255,140,110],.07]});
-  g.save();g.filter='blur(5px)';rumput(g,C,t,-.95,'#5a2c44',24,.34,8);g.restore();
-  for(let i=0;i<20;i++){const x=((sR(i,111)*1400-t*90)%1400+1400)%1400-150,y=(sR(i,112)*2000+t*110)%2000-60;g.save();g.translate(x+30*Math.sin(t+i),y);g.rotate(t+i);disc(g,['#e08a4a','#d0603e'][i%2],0,0,i%6?13:30,i%6?7:16);g.restore()}
-  debu(g,t,24,[255,216,150],.6,0,10);hangat(g,.32);vig(g,.55)}
+// Every foot is planted in world space. Synced to the audio: cane touches at TK, the foot lands 0.2 s later, then a pause.
+const DL=.058,TK=[56.0,56.9,57.8];
+function kaki(t,dl=0,d=DL){let L_=[0,0],R_=[-d,0],x=-d/2,cn=0,cl_=0;TK.forEach((T,k)=>{const q=cl((t-T-dl)/.2),e=ease(q),c=cl((t-T+.3)/.3),F=k%2?L_:R_;F[0]+=2*d*e;if(q>0&&q<1)F[1]=.01*Math.sin(Math.PI*q);x+=d*ease((t-T-dl)/.5);cn+=d*ease(c);if(c>0&&c<1)cl_=.04*Math.sin(Math.PI*c)});return {x,L:L_,R:R_,cn,cl:cl_}}
+function langkah(g,t){const u=t-55.72,ts=55.72+.2*u+.8*.45*(1-Math.exp(-u/.45)),bp=kaki(t),ib=kaki(t,.05),hr=kaki(t,.1),ad=kaki(t,.18),X0=-.25,X=X0+bp.x,C=hh(mkc(X*.8+.13,1.08,-1.95+.12*bp.x,1035,1500),ts,.35),h=HARI.senja;
+  halaman(g,C,ts,h,{sx:830-C.x*20,sy:120,sr:96});for(const[x,z]of[[-6,14],[-2.5,18],[3.2,15],[7,19]])pohon(g,C,x,z,4.6,ts,[206,110,76]);
+  floor(g,C,-20,20,-3,3,'#c08064');floor(g,C,-20,20,.1,2.0,'#e0a27c');for(let i=0;i<26;i++){const x=-4+sR(i,51)*8,z=.25+1.6*sR(i,52);floor(g,C,x,x+.1+.12*sR(i,53),z,z+.025,'rgba(160,92,74,.45)')}rumah(g,C,-5.4,6.5,ts,{pal:PAL.senja,lit:.8});pagar(g,C,-12,14,3.5,'#cf9480',.7);rumput(g,C,ts,2.8,'#a07a50',40,.24,5);
+  const {B,I,A}=kel(1),sh=(x,z,w,l)=>poly(g,C,[[x-w,.004,z],[x+w,.004,z],[x+w-l,.004,z-1.9],[x-w*1.6-l,.004,z-1.9]],'rgba(96,38,66,.42)'),lok=(k,s)=>[[(k.L[0]-k.x)/s,k.L[1]/s],[(k.R[0]-k.x)/s,k.R[1]/s]];
+  const Xi=X0+ib.x+.66,Xh=X0+hr.x-.5;sh(X,1.1,.15,1.5);sh(Xi,1.05,.13,1.5);sh(Xh,1.2,.1,1.5);
+  at(g,C,X0+ad.x-1.12,0,2.2,g=>fig(g,A,{h:1.02,d:1,ft:lok(ad,1.02),tilt:.06,L:[-.12,-.88],R:[.12,-.88]},t));
+  at(g,C,Xi,0,1.15,g=>fig(g,I,{h:.9,d:-.35,ft:lok(ib,.9),bend:.1,tilt:-.12,hy:.03,L:[-.27,-.98],R:[.16,-.86]},t));
+  // Bapak: bent back, trembling hand; the cane lands before the foot moves
+  const s=.93,bd=.2+.025*Math.sin(u*1.9)+.05*win(t,TK[0]-.05,TK[0]+.35,.2)+.05*win(t,TK[1]-.05,TK[1]+.35,.2),tr=.008*Math.sin(t*41)+.004*Math.sin(t*67),hw=[.37+.25*(bp.cn-bp.x-DL/2)+tr*.6,-.8+tr],inv=([x,y])=>{x/=s;y=y/s+.8;return [x*Math.cos(bd)+y*Math.sin(bd),-x*Math.sin(bd)+y*Math.cos(bd)-.8]};
+  at(g,C,X,0,1.05,g=>{const tip=[.43+(bp.cn-bp.x)-DL/2,-.005-bp.cl];st(g,.035,'#6a3440',[hw,tip]);g.strokeStyle='#6a3440';g.lineWidth=.035;g.beginPath();g.arc(hw[0]-.045,hw[1]-.01,.045,Math.PI,TAU);g.stroke();fig(g,B,{h:s,d:.8,ft:lok(bp,s),bend:bd,tilt:.1+.03*Math.sin(u*1.7),hx:-.02,hy:.03,R:inv(hw),L:inv([-.13,-.98])},t);for(const T of TK){const v=(t-T)/.6;if(v>0&&v<1)for(let i=0;i<5;i++)disc(g,`rgba(255,226,184,${.4*(1-v)})`,tip[0]+(i-2)*.035*(1+2*v),-.01-.05*v*Math.sin(i+1),.016+.02*v)}});
+  // the traveller holds the arm, waits, and keeps looking down at him
+  const P=cp(STAND),br=.008*Math.sin(t*1.5),wt=win(t,56.4,56.9,.25)+win(t,57.3,57.8,.25);P.hip=[0,-.79];P.neck=[.02,-1.43-br];P.head=[.055+.012*wt,-1.645-br*1.2+.012*wt];P.ht=.17+.04*wt;P.ex=.075;for(const[n,k,q]of[['ll',hr.L,-1],['rl',hr.R,1]]){const fx=k[0]-hr.x;P[n]=[[fx*.5+.03,-.41-k[1]],[fx,-.02-k[1]]]}P.la=[[-.13,-1.08],[-.1,-.82]];P.ra=[[.17,-1.1],[X-Xh-.17,-1.03]];P.lf=0;
+  hero3(g,C,Xh,0,1.0,P,t,{mouth:-.45,sad:1,blink:blinkK(t*.7),dim:.35,aura:.14,rims:[[.9,-1.5,[255,196,120],.5,.9]],shade:[[255,140,110],.07]});
+  g.save();g.filter='blur(5px)';rumput(g,C,ts,-.95,'#5a2c44',24,.34,8);g.restore();
+  for(let i=0;i<20;i++){const x=((sR(i,111)*1400-ts*90)%1400+1400)%1400-150,y=(sR(i,112)*2000+ts*110)%2000-60;g.save();g.translate(x+30*Math.sin(ts+i),y);g.rotate(ts+i);disc(g,['#e08a4a','#d0603e'][i%2],0,0,i%6?13:30,i%6?7:16);g.restore()}
+  debu(g,ts,24,[255,216,150],.6,0,10);hangat(g,.32);vig(g,.55)}
 // ---------- 58.2-63.2 one chair ----------
 function kursiKosong(g,t){const u=sine((t-58.2)/5),C=hh(mkc(lerp(-.2,.14,u),lerp(1.32,1.16,u),lerp(-2.75,-2.05,u),lerp(930,955,u),1500),t,.55),bm=sm((t-59.5)/.9),suck=ease((t-62.75)/.45);
   ruang(g,C,t*.4,{dark:.62,cold:.75,sky:['#2a2f6c','#6a6aae'],clk:9.4,lx:.55});
@@ -82,7 +87,7 @@ function kursiKosong(g,t){const u=sine((t-58.2)/5),C=hh(mkc(lerp(-.2,.14,u),lerp
 function frame5(t,o){
   if(t<52.95)pulang(o,t);
   if(t>=52.7&&t<56.05){const k=ease((t-52.72)/.24);o.save();o.globalAlpha=k;if(k<1){clear(xg);meja(xg,t);o.drawImage(XC,0,0)}else meja(o,t);o.restore()}
-  if(t>=55.72&&t<58.75){const p=(t-55.72)/.7;if(p<1){clear(L.fg);L.fg.drawImage(o.canvas,0,0);clear(o);langkah(o,t);flip(o,L.F1,p)}else langkah(o,t)}
+  if(t>=55.72&&t<58.75){const p=(t-55.72)/.45;if(p<1){clear(L.fg);L.fg.drawImage(o.canvas,0,0);clear(o);langkah(o,t);flip(o,L.F1,p)}else langkah(o,t)}
   if(t>=58.05){const p=(t-58.05)/.8;if(p<1){clear(L.fg);L.fg.drawImage(o.canvas,0,0);clear(o);kursiKosong(o,t);flip(o,L.F1,p)}else kursiKosong(o,t)}
   kalender(o,t,51.12,9,131);kalender(o,t,52.5,13,141);
   if(t<46.75)celah(o,1-ease((t-46)/.72));

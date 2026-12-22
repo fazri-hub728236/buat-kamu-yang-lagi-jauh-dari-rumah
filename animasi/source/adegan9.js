@@ -48,8 +48,8 @@ function malam(o,t){const C=kam(t),g=ug;clear(g);const hz=langitMalam(g,t,C),Z=0
   o.save();for(let i=0;i<5;i++){const v=((t-84.6)*.085+sR(i,81))%1,x=[60,1010,-10,960,120][i]+40*Math.sin(t*.5+i);o.globalAlpha=.55;lampion(o,x,lerp(H+200,-260,v),84+46*sR(i,82),t,sm((t-85.6)/1),i)}o.restore();
   for(let i=0;i<26;i++){const x=sR(i,91)*W+60*Math.sin(t*.6+i),y=lerp(1250,1880,sR(i,92))+30*Math.cos(t*.8+i*2);glow(o,x,y,14,[255,236,150],.75*Math.max(0,Math.sin(t*1.7+i*2)))}
   // pages of the broken wall rise and turn into lanterns
-  if(t<88.4)for(let i=0;i<34;i++){const v=(t-84.5-.035*i)/2.7;if(v<=0||v>=1)continue;const a=sR(i,101)*TAU,x=540+Math.cos(a)*(240+520*sR(i,102))*Math.sqrt(v),y=1050+Math.sin(a)*400*Math.sqrt(v)-1150*v*v,w=60+110*sR(i,103),m=sm((v-.45)/.3);kertas(o,x,y,w*(1-.3*m),v*5+i,Math.cos(v*6+i),i%2?i%8:-1,(1-m)*cl(v/.06),.2);if(m>0)lampion(o,x,y,w*.4,t,m*cl((1-v)/.2),i)}
   capGelap(o,[8,8,36],.3);vig(o,.5)}
-function frame9(t,o){malam(o,t);if(t<85.3){o.fillStyle=`rgba(255,240,220,${.9*(1-sm((t-84.55)/.7))})`;o.fillRect(0,0,W,H)}
+function halamanNaik(o,t){if(t<88.4)for(let i=0;i<34;i++){const v=(t-84.5-.035*i)/2.7;if(v<=0||v>=1)continue;const a=sR(i,101)*TAU,x=540+Math.cos(a)*(240+520*sR(i,102))*Math.sqrt(v),y=1050+Math.sin(a)*400*Math.sqrt(v)-1150*v*v,w=60+110*sR(i,103),m=sm((v-.45)/.3);kertas(o,x,y,w*(1-.3*m),v*5+i,Math.cos(v*6+i),i%2?i%8:-1,(1-m)*cl(v/.06),.2);if(m>0)lampion(o,x,y,w*.4,t,m*cl((1-v)/.2),i)}}
+function frame9(t,o){malam(o,t);const T7=require('./adegan7.js');T7.kilatHangat(o,t);halamanNaik(o,t);T7.lembaran(o,t);
   const k=ease((t-99.55)/.65);if(k>0){glow(o,HXs,1400,1900*k,[255,206,170],.95*k);glow(o,HXs,1400,900*k,[255,246,226],k)}bloom(o,.36);if(t>99.9){o.fillStyle=`rgba(255,240,216,${ease((t-99.9)/.27)})`;o.fillRect(0,0,W,H)}}
 module.exports={frame9,lampion};

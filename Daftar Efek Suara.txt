@@ -25,3 +25,29 @@ Suara suasana halus, gaya video "Cuma Kamu yang Membaca Semuanya" (detik | suara
 133.8 | hembusan | kembali ke kamar kecil
 143.2, 144.4, 145.6 | detak jantung halus | memeluk diri
 146.4-148.0 | kertas | kelopak dan cahaya naik
+
+TAMBAHAN (efek kecil, waktunya mengikuti gambar)
+0.6-9, 16.2-22, 25-31 | jam dinding
+9.8 | HP padam
+11.4-14.6 | piring dan sendok di meja keluarga
+18.25-19.2 | menuang air; 19.35 gelas; 19.9-21.6 gelembung; 20.8 selimut
+23.2, 24.2 | guntur
+24.7-26.7 | langkah lewat di balik pintu
+27.3-28.8 | suara menumis; 28.75 bayangan keluarga lenyap jadi serbuk
+36.5-38.3 | langkah berlari; 38.1 kereta melintas; 39.0 klakson kereta jauh
+51.1 | pintu rumah
+53.6-55.9 | detik jam, rambut memutih
+TONGKAT 56.0, 56.9, 57.8 | LANGKAH KAKEK 56.2, 57.1, 58.0 (tiga langkah pelan saja)
+60.0 | denting rendah, kursi kosong
+63.6-70.4 | detik jam; 63.9-66.6 berlari; 66.4, 67.9, 69.4 dentang
+79.6 | dua HP padam
+84.05-85.3 | dinding pecah jadi cahaya, kilau
+86.5-99 | kelip bintang; 94.4 bintang jatuh; 97.6, 98.8 detak jantung
+99.5-100.6 | cahaya mengembang; 100.4-107 kertas; 106.7 rumah cahaya jadi
+111.5 | mangkuk; 112.9 selimut
+118.1-119.2 | mengetik "aku kangen"; 119.55 terkirim; 119.9 burung cahaya
+122.0-128.8 | roda kereta; 122.6 klakson jauh
+129.0-131.5 | kepak burung, langkah pulang; 132.2 pintu
+138.35 | tali lampu; 138.4, 138.95, 139.25, 139.75, 140.2 lampu menyala
+141.7 | memeluk diri; 143.2, 144.4, 145.6 detak jantung
+146.6 | kilau kartu akhir

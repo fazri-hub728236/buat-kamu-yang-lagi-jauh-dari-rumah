@@ -1,0 +1,699 @@
+[
+{
+"n": 1,
+"s": 1.5,
+"e": 3.44,
+"text": "Pernah nggak… kamu bilang",
+"miss": [
+0,
+0
+],
+"a": 1.44,
+"b": 3.89
+},
+{
+"n": 2,
+"s": 4.24,
+"e": 5.82,
+"text": "\"aku [baik-baik aja] di sini,\"",
+"miss": [
+0,
+0
+],
+"a": 4.18,
+"b": 6.27
+},
+{
+"n": 3,
+"s": 6.56,
+"e": 9.76,
+"text": "lalu [menangis] setelah teleponnya ditutup?",
+"miss": [
+0,
+0
+],
+"a": 6.5,
+"b": 10.21
+},
+{
+"n": 4,
+"s": 10.66,
+"e": 12.78,
+"text": "Orang rumah tanya, \"[Sudah makan]?\"",
+"miss": [
+0,
+0
+],
+"a": 10.6,
+"b": 13.23
+},
+{
+"n": 5,
+"s": 13.62,
+"e": 14.56,
+"text": "Kamu jawab, \"[sudah].\"",
+"miss": [
+0,
+0
+],
+"a": 13.56,
+"b": 15.01
+},
+{
+"n": 6,
+"s": 15.56,
+"e": 17.02,
+"text": "Padahal malam itu,",
+"miss": [
+0,
+0
+],
+"a": 15.5,
+"b": 17.47
+},
+{
+"n": 7,
+"s": 17.68,
+"e": 19.24,
+"text": "kamu cuma minum [air putih],",
+"miss": [
+0,
+0
+],
+"a": 17.62,
+"b": 19.69
+},
+{
+"n": 8,
+"s": 19.82,
+"e": 21.72,
+"text": "lalu [memaksa diri] untuk tidur.",
+"miss": [
+0,
+0
+],
+"a": 19.76,
+"b": 22.17
+},
+{
+"n": 9,
+"s": 22.5,
+"e": 25.46,
+"text": "Di kota ini, nggak ada yang [mengetuk pintu]",
+"miss": [
+0,
+0
+],
+"a": 22.44,
+"b": 25.4
+},
+{
+"n": 10,
+"s": 25.46,
+"e": 26.26,
+"text": "waktu kamu [sakit].",
+"miss": [
+0,
+0
+],
+"a": 25.4,
+"b": 26.71
+},
+{
+"n": 11,
+"s": 27.14,
+"e": 28.66,
+"text": "Nggak ada [suara dari dapur]",
+"miss": [
+2,
+0
+],
+"a": 27.08,
+"b": 28.6
+},
+{
+"n": 12,
+"s": 28.66,
+"e": 29.6,
+"text": "waktu kamu bangun.",
+"miss": [
+0,
+0
+],
+"a": 28.6,
+"b": 30.05
+},
+{
+"n": 13,
+"s": 30.54,
+"e": 31.9,
+"text": "Cuma ada [kamar kecil],",
+"miss": [
+0,
+0
+],
+"a": 30.48,
+"b": 32.35
+},
+{
+"n": 14,
+"s": 32.46,
+"e": 35.6,
+"text": "dan kamu… yang belajar kuat [sendirian].",
+"miss": [
+0,
+0
+],
+"a": 32.4,
+"b": 36.05
+},
+{
+"n": 15,
+"s": 36.18,
+"e": 38.36,
+"text": "Dulu, kamu ingin cepat-cepat",
+"miss": [
+0,
+0
+],
+"a": 36.12,
+"b": 38.3
+},
+{
+"n": 16,
+"s": 38.36,
+"e": 39.18,
+"text": "[pergi] dari [rumah].",
+"miss": [
+0,
+0
+],
+"a": 38.3,
+"b": 39.63
+},
+{
+"n": 17,
+"s": 40.18,
+"e": 42.96,
+"text": "Sekarang, kamu rela [menukar apa saja],",
+"miss": [
+0,
+0
+],
+"a": 40.12,
+"b": 43.41
+},
+{
+"n": 18,
+"s": 43.72,
+"e": 45.48,
+"text": "demi [satu sore biasa] di sana.",
+"miss": [
+0,
+0
+],
+"a": 43.66,
+"b": 45.93
+},
+{
+"n": 19,
+"s": 46.34,
+"e": 48.26,
+"text": "Dan yang paling menakutkan",
+"miss": [
+0,
+0
+],
+"a": 46.28,
+"b": 48.2
+},
+{
+"n": 20,
+"s": 48.26,
+"e": 49.1,
+"text": "[bukan rindunya].",
+"miss": [
+0,
+0
+],
+"a": 48.2,
+"b": 49.55
+},
+{
+"n": 21,
+"s": 49.8,
+"e": 51.56,
+"text": "Tapi setiap kali kamu [pulang],",
+"miss": [
+0,
+0
+],
+"a": 49.74,
+"b": 51.94
+},
+{
+"n": 22,
+"s": 52.0,
+"e": 53.24,
+"text": "selalu ada yang [berubah].",
+"miss": [
+0,
+0
+],
+"a": 51.94,
+"b": 53.69
+},
+{
+"n": 23,
+"s": 53.98,
+"e": 55.26,
+"text": "Rambut yang [makin putih].",
+"miss": [
+0,
+0
+],
+"a": 53.92,
+"b": 55.71
+},
+{
+"n": 24,
+"s": 56.18,
+"e": 57.38,
+"text": "Langkah yang [makin pelan].",
+"miss": [
+0,
+0
+],
+"a": 56.12,
+"b": 57.83
+},
+{
+"n": 25,
+"s": 58.38,
+"e": 60.04,
+"text": "Atau [satu kursi]…",
+"miss": [
+0,
+0
+],
+"a": 58.32,
+"b": 59.98
+},
+{
+"n": 26,
+"s": 60.04,
+"e": 61.68,
+"text": "yang sekarang [kosong].",
+"miss": [
+0,
+0
+],
+"a": 59.98,
+"b": 62.13
+},
+{
+"n": 27,
+"s": 63.29,
+"e": 65.28,
+"text": "Kamu sedang [mengejar masa depan]…",
+"miss": [
+0,
+0
+],
+"a": 63.23,
+"b": 65.73
+},
+{
+"n": 28,
+"s": 65.96,
+"e": 68.58,
+"text": "sementara waktu, diam-diam",
+"miss": [
+0,
+0
+],
+"a": 65.9,
+"b": 68.52
+},
+{
+"n": 29,
+"s": 68.58,
+"e": 70.1,
+"text": "mengambil [rumah] yang kamu kenal.",
+"miss": [
+0,
+0
+],
+"a": 68.52,
+"b": 70.55
+},
+{
+"n": 30,
+"s": 70.8,
+"e": 71.4,
+"text": "Kamu tahu?",
+"miss": [
+0,
+0
+],
+"a": 70.74,
+"b": 71.85
+},
+{
+"n": 31,
+"s": 72.34,
+"e": 74.3,
+"text": "Waktu kamu bilang \"aku [baik-baik aja],\"",
+"miss": [
+0,
+0
+],
+"a": 72.28,
+"b": 74.75
+},
+{
+"n": 32,
+"s": 75.04,
+"e": 76.88,
+"text": "mereka menjawab, \"[kami juga].\"",
+"miss": [
+0,
+0
+],
+"a": 74.98,
+"b": 77.33
+},
+{
+"n": 33,
+"s": 77.72,
+"e": 78.74,
+"text": "[Mereka juga bohong].",
+"miss": [
+0,
+0
+],
+"a": 77.66,
+"b": 80.6,
+"besar": 1
+},
+{
+"n": 34,
+"s": 80.9,
+"e": 82.74,
+"text": "Kalian saling menyembunyikan [air mata],",
+"miss": [
+0,
+0
+],
+"a": 80.84,
+"b": 82.68
+},
+{
+"n": 35,
+"s": 82.74,
+"e": 84.64,
+"text": "karena [saling sayang].",
+"miss": [
+0,
+0
+],
+"a": 82.68,
+"b": 84.58
+},
+{
+"n": 36,
+"s": 84.64,
+"e": 87.76,
+"text": "Dan kalau orang yang paling kamu [rindukan]",
+"miss": [
+0,
+0
+],
+"a": 84.58,
+"b": 88.08
+},
+{
+"n": 37,
+"s": 88.14,
+"e": 89.86,
+"text": "sudah nggak bisa kamu [telepon lagi]…",
+"miss": [
+1,
+0
+],
+"a": 88.08,
+"b": 90.31
+},
+{
+"n": 38,
+"s": 91.67,
+"e": 92.88,
+"text": "rindumu nggak [sia-sia].",
+"miss": [
+0,
+0
+],
+"a": 91.61,
+"b": 93.33
+},
+{
+"n": 39,
+"s": 93.8,
+"e": 95.28,
+"text": "Caramu [bertahan] hari ini,",
+"miss": [
+0,
+0
+],
+"a": 93.74,
+"b": 95.73
+},
+{
+"n": 40,
+"s": 95.82,
+"e": 97.18,
+"text": "adalah [bagian dari mereka]",
+"miss": [
+0,
+0
+],
+"a": 95.76,
+"b": 97.12
+},
+{
+"n": 41,
+"s": 97.18,
+"e": 98.68,
+"text": "yang [masih hidup] di dalam kamu.",
+"miss": [
+0,
+0
+],
+"a": 97.12,
+"b": 99.13
+},
+{
+"n": 42,
+"s": 100.4,
+"e": 101.0,
+"text": "Dengar, ya.",
+"miss": [
+0,
+0
+],
+"a": 100.34,
+"b": 101.45
+},
+{
+"n": 43,
+"s": 101.78,
+"e": 103.16,
+"text": "Kamu [nggak lemah] karena rindu.",
+"miss": [
+0,
+0
+],
+"a": 101.72,
+"b": 103.61
+},
+{
+"n": 44,
+"s": 103.84,
+"e": 104.96,
+"text": "[Rindu] itu tanda,",
+"miss": [
+0,
+0
+],
+"a": 103.78,
+"b": 105.41
+},
+{
+"n": 45,
+"s": 105.68,
+"e": 107.38,
+"text": "kamu pernah punya tempat yang [hangat].",
+"miss": [
+0,
+0
+],
+"a": 105.62,
+"b": 107.83
+},
+{
+"n": 46,
+"s": 108.18,
+"e": 110.46,
+"text": "Jadi [bertahanlah] sedikit lagi.",
+"miss": [
+0,
+0
+],
+"a": 108.12,
+"b": 110.91
+},
+{
+"n": 47,
+"s": 111.3,
+"e": 112.26,
+"text": "[Makan] yang benar.",
+"miss": [
+0,
+0
+],
+"a": 111.24,
+"b": 112.71
+},
+{
+"n": 48,
+"s": 113.0,
+"e": 113.98,
+"text": "[Istirahat] yang cukup.",
+"miss": [
+0,
+0
+],
+"a": 112.94,
+"b": 113.92
+},
+{
+"n": 49,
+"s": 113.98,
+"e": 116.74,
+"text": "Dan kalau masih ada yang bisa kamu [hubungi]",
+"miss": [
+0,
+0
+],
+"a": 113.92,
+"b": 116.68
+},
+{
+"n": 50,
+"s": 116.74,
+"e": 118.66,
+"text": "malam ini, bilang aja,",
+"miss": [
+0,
+0
+],
+"a": 116.68,
+"b": 119.11
+},
+{
+"n": 51,
+"s": 119.44,
+"e": 120.1,
+"text": "\"[aku kangen].\"",
+"miss": [
+0,
+0
+],
+"a": 119.38,
+"b": 120.55
+},
+{
+"n": 52,
+"s": 121.96,
+"e": 123.76,
+"text": "Kamu pergi sejauh ini,",
+"miss": [
+0,
+0
+],
+"a": 121.9,
+"b": 124.12
+},
+{
+"n": 53,
+"s": 124.18,
+"e": 125.9,
+"text": "bukan untuk [melupakan rumah].",
+"miss": [
+0,
+0
+],
+"a": 124.12,
+"b": 126.35
+},
+{
+"n": 54,
+"s": 127.36,
+"e": 130.42,
+"text": "Kamu pergi, supaya suatu hari…",
+"miss": [
+0,
+0
+],
+"a": 127.3,
+"b": 130.87
+},
+{
+"n": 55,
+"s": 131.16,
+"e": 132.76,
+"text": "kamu bisa [pulang] dengan bangga.",
+"miss": [
+0,
+0
+],
+"a": 131.1,
+"b": 133.21
+},
+{
+"n": 56,
+"s": 134.24,
+"e": 136.76,
+"text": "Dan sampai hari itu datang,",
+"miss": [
+0,
+0
+],
+"a": 134.18,
+"b": 137.21
+},
+{
+"n": 57,
+"s": 137.6,
+"e": 139.2,
+"text": "jadilah [rumah] untuk dirimu sendiri.",
+"miss": [
+0,
+0
+],
+"a": 137.54,
+"b": 139.65
+},
+{
+"n": 58,
+"s": 141.63,
+"e": 143.06,
+"text": "[Peluk dirimu] pelan-pelan, ya.",
+"miss": [
+0,
+0
+],
+"a": 141.57,
+"b": 143.51
+}
+]

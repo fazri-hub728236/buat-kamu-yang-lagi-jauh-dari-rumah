@@ -51,10 +51,13 @@ function punggung(o,t){const u=sine((t-80.6)/4),zm=lerp(-1.95,-1.72,u);
   const k=sm((t-81.2)/1.2);tembok(o,t,150);o.save();o.globalCompositeOperation='lighter';for(const[lw,a]of[[20,.16],[7,.45],[2.5,.95]]){o.strokeStyle=`rgba(255,190,190,${a*k})`;o.lineWidth=lw;o.beginPath();for(let i=0;i<=24;i++){const x=lerp(372,745,i/24);o.lineTo(x,lerp(1225,1345,i/24)+34*Math.sin(i*.55-t*6)*Math.sin(Math.PI*i/24))}o.stroke()}o.restore();for(let i=0;i<5;i++){const v=(t*.7+i/5)%1;glow(o,lerp(372,745,i%2?v:1-v),lerp(1225,1345,i%2?v:1-v),26,[255,220,210],.9*k*Math.sin(Math.PI*v))}
   debu(o,t,18,[190,180,255],.4);capGelap(o,[12,10,40],.42);vig(o,.6)}
 function pecah(o,t){const v=cl((t-84.28)/.34);if(v<=0)return;clear(pg);pg.drawImage(o.canvas,0,0);const e=v*v;o.fillStyle='#fff0dc';o.save();glow(o,540,1000,1500*ease(v),[255,226,190],.95,1900*ease(v));for(let j=0;j<16;j++)for(let i=0;i<2;i++){const s=i?1:-1,x=540+s*38,y=j*124+60,dx=s*(180+900*sR(j,i+5))*e,dy=(y-1000)*.9*e-160*e,r=s*4*e*(sR(j,i+7)+.2),k=1+2.4*e*sR(j,i+9);o.save();o.translate(x+dx,y+dy);o.rotate(r);o.scale(k,k);o.beginPath();o.moveTo(-40,-60+14*sR(j,1));o.lineTo(34,-52);o.lineTo(42,46+20*sR(j,2));o.lineTo(-30,62);o.closePath();o.clip();o.drawImage(PC,-x,-y);o.strokeStyle='rgba(255,236,206,.9)';o.lineWidth=6;o.stroke();o.restore()}o.restore();
-  for(let i=0;i<26;i++){const a=sR(i,31)*TAU,r=1200*e*(.3+sR(i,32));kertas(o,540+Math.cos(a)*r,1000+Math.sin(a)*r-200*e,90+160*sR(i,33)*(1+e),v*4+i,Math.cos(v*7+i),i%2?i%8:-1,cl(v*3),.3)}o.fillStyle=`rgba(255,240,220,${.85*sm((v-.35)/.65)})`;o.fillRect(0,0,W,H)}
+  kilatHangat(o,t);lembaran(o,t)}
+// warm burst: full for three frames, then blue dies first, then green, so it fades like an ember and never turns grey
+function kilatHangat(o,t){const a=t<84.5?sm((t-84.36)/.15):t<84.61?1:Math.max(0,1-(t-84.6)/.24)**1.5;if(a<=0)return;o.save();o.globalCompositeOperation='lighter';const c=(k,g_,b_)=>`rgb(${255*Math.min(1,a*k)|0},${g_*Math.min(1,a**1.7*k)|0},${b_*Math.min(1,a**3*k)|0})`,G=o.createRadialGradient(540,1000,0,540,1000,1250);G.addColorStop(0,c(1.15,244,196));G.addColorStop(.4,c(1,206,120));G.addColorStop(1,c(.92,132,62));o.fillStyle=G;o.fillRect(0,0,W,H);o.restore()}
+function lembaran(o,t){const v=cl((t-84.28)/.34,0,2.2),e=v*v;if(v<=0||v>=2.2)return;for(let i=0;i<26;i++){const a=sR(i,31)*TAU,r=1200*e*(.3+sR(i,32));kertas(o,540+Math.cos(a)*r,1000+Math.sin(a)*r-200*e,90+160*sR(i,33)*Math.min(2.6,1+e),v*4+i,Math.cos(v*7+i),i%2?i%8:-1,cl(v*3)*cl((2.2-v)/.5),.12)}}
 function frame7(t,o){const k=ease((t-80.42)/.5);
   if(k<1){o.save();o.translate(0,-H*k);dua(o,t);o.restore()}
   if(k>0){clear(L.b);punggung(L.b,t);o.drawImage(L.B,0,H*(1-k));if(k<1)tembok(o,t,lerp(14,150,k))}
   const p=ease((t-70.55)/.62);if(p<1){clear(pg);lembarPenuh(pg);const w=540*Math.cos(p*Math.PI/2);for(const s of[0,1]){o.save();const x=s?W-w:0;o.shadowColor='rgba(20,8,40,.7)';o.shadowBlur=50;o.drawImage(PC,s?540:0,0,540,H,x,0,w,H);o.shadowBlur=0;o.fillStyle=`rgba(60,24,80,${.55*p})`;o.fillRect(x,0,w,H);o.restore()}}
   bloom(o,.32);if(t>84.2)pecah(o,t)}
-module.exports={frame7,frame8:frame7};
+module.exports={kilatHangat,lembaran,frame7,frame8:frame7};
