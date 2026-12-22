@@ -39,7 +39,15 @@ rep("g.fillStyle=hr;if(f.st==='cap')","""if(f.st==='hijab'){g.fillStyle=hr;g.beg
   else{g.fillStyle=hr;if(f.st==='cap')""")
 rep("  const ink=tc('#5a2f45',.5)","  }const ink=tc('#5a2f45',.5)")
 rep(";if(f.st==='glasses'){g.strokeStyle=ink",";if(f.st==='glasses'||f.gl){g.strokeStyle=ink")
+# seated / crying family members, moustache, custom legs
+rep("const leg=(q,s)=>{","const leg=(q,s)=>{if(o.sit){const c=s<0?tc(mixc(hex(o.bot||f.bot),[24,16,48],.25)):bot,K=o.sit===1?[[s*.13,hy+.06],[s*.13,hy+.5]]:[[o.sit*.4+s*.02,hy-.3+s*.03],[o.sit*(.55+s*.05),hy+.06]];st(g,.1,c,[[s*.06,hy],...K]);st(g,.085,tc('#2c2148'),[K[1],[K[1][0]+(o.sit===1?s*.03:o.sit*.08),K[1][1]]]);return}")
+rep("if(o.plain){","if(o.fr){g.arc(ex,.112,.032,Math.PI*1.15,Math.PI*1.85)}else if(o.plain){")
+rep("g.restore();if(o.frontArms)","if(f.ms)st(g,.026,hr,[[ex-.05,.06],[ex,.048],[ex+.05,.06]]);if(o.tr)for(const k of[-.052,.052]){st(g,.014,`rgba(150,200,255,${.75*o.tr})`,[[ex+k,.055],[ex+k*1.1,.13]]);const q=(t*.7+(k>0?.4:0))%1;disc(g,`rgba(215,235,255,${o.tr*(1-q*.4)})`,ex+k*1.08,.055+.08*q,.012,.017)}g.restore();if(o.frontArms)")
 s=head+s
+# hero seen from behind
+i_=s.index("function me6(");h2,s=s[:i_],s[i_:]
+rep("g.stroke();g.restore();\n  const dm=","g.stroke();if(o.back){g.fillStyle=F;g.beginPath();g.arc(0,0,62*u,0,TAU);g.fill()}g.restore();\n  const dm=")
+s=h2+s
 # "if" chain inside the else keeps its own braces; the closing brace sits before `const ink`
 names_=set()
 for l in s.split('\n'):
