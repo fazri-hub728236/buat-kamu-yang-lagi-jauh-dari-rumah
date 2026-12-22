@@ -19,9 +19,9 @@ Kode: `animasi/source/`. Semua waktu di bawah = detik di video penuh.
 |---|---|---|
 | 0,0–2,6 | Dari luar jendela kos yang basah: papan neon berkedip, tetes hujan mengalir di kaca, karakter kecil bercahaya di dalam. Kamera menembus kaca. | hujan; "Pernah nggak…" 1,5 |
 | 2,6–6,4 | Karakter duduk di tepi kasur, video call, tersenyum, melambai, tangan di dada. | "aku baik-baik aja di sini" 4,2–5,8 |
-| 6,5–9,4 | Senyum mulai gemetar, tangan kiri meremas seprai (tidak terlihat dari HP), mata berkaca-kaca. | "lalu menangis…" 6,6–7,9 |
-| 9,4–9,9 | **Panggilan berakhir, layar gelap**; cahaya hangat di wajah padam, senyum runtuh. | "ditutup" 9,3 |
-| 9,9–10,6 | Air mata jatuh; kamera ikut menukik ke layar HP yang gelap. | |
+| 6,5–8,9 | Tetap tersenyum penuh, melambaikan tangan pamit ke keluarga. **Belum ada air mata selama HP menyala.** | "lalu menangis…" 6,6–7,9 |
+| 8,9–9,4 | **Panggilan berakhir, layar gelap**; cahaya hangat padam, senyum tertahan sebentar lalu runtuh. | "telepon ditutup" 8,8–9,3 |
+| 9,4–10,6 | Baru menangis: air mata mengalir, bahu gemetar, HP turun ke pangkuan; satu tetes jatuh ke layar gelap dan kamera menukik. | |
 
 - **Lapisan:** kota berhujan di jendela belakang · dinding, pintu, jam, foto · karakter dan kasur · jemuran, kipas, tirai, kaca depan · tetes hujan dan debu cahaya.
 - **Efek wow:** menembus kaca basah; cahaya hangat HP mati sekaligus dari seluruh kamar.
