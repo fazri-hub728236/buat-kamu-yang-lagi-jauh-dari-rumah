@@ -1,0 +1,1277 @@
+[
+{
+"mulai": 1.5,
+"selesai": 1.74,
+"kata": "Pernah"
+},
+{
+"mulai": 1.74,
+"selesai": 1.92,
+"kata": "ga?"
+},
+{
+"mulai": 2.58,
+"selesai": 3.02,
+"kata": "Kamu"
+},
+{
+"mulai": 3.02,
+"selesai": 3.44,
+"kata": "bilang,"
+},
+{
+"mulai": 4.24,
+"selesai": 4.68,
+"kata": "aku"
+},
+{
+"mulai": 4.68,
+"selesai": 4.9,
+"kata": "baik"
+},
+{
+"mulai": 4.9,
+"selesai": 5.1,
+"kata": "-baik"
+},
+{
+"mulai": 5.1,
+"selesai": 5.4,
+"kata": "aja"
+},
+{
+"mulai": 5.4,
+"selesai": 5.82,
+"kata": "disini,"
+},
+{
+"mulai": 6.56,
+"selesai": 7.22,
+"kata": "lalu"
+},
+{
+"mulai": 7.22,
+"selesai": 7.88,
+"kata": "menangis"
+},
+{
+"mulai": 7.88,
+"selesai": 8.84,
+"kata": "setelah"
+},
+{
+"mulai": 8.84,
+"selesai": 9.18,
+"kata": "telefone"
+},
+{
+"mulai": 9.18,
+"selesai": 9.3,
+"kata": "yang"
+},
+{
+"mulai": 9.3,
+"selesai": 9.76,
+"kata": "ditutup."
+},
+{
+"mulai": 10.66,
+"selesai": 11.02,
+"kata": "Orang"
+},
+{
+"mulai": 11.02,
+"selesai": 11.2,
+"kata": "rumah"
+},
+{
+"mulai": 11.2,
+"selesai": 11.58,
+"kata": "tanya,"
+},
+{
+"mulai": 12.2,
+"selesai": 12.46,
+"kata": "sudah"
+},
+{
+"mulai": 12.46,
+"selesai": 12.78,
+"kata": "makan?"
+},
+{
+"mulai": 13.62,
+"selesai": 14.02,
+"kata": "Kamu"
+},
+{
+"mulai": 14.02,
+"selesai": 14.28,
+"kata": "jawab"
+},
+{
+"mulai": 14.28,
+"selesai": 14.56,
+"kata": "sudah."
+},
+{
+"mulai": 15.56,
+"selesai": 16.22,
+"kata": "Padahal"
+},
+{
+"mulai": 16.22,
+"selesai": 16.7,
+"kata": "malam"
+},
+{
+"mulai": 16.7,
+"selesai": 17.02,
+"kata": "itu,"
+},
+{
+"mulai": 17.68,
+"selesai": 18.1,
+"kata": "kamu"
+},
+{
+"mulai": 18.1,
+"selesai": 18.34,
+"kata": "cuma"
+},
+{
+"mulai": 18.34,
+"selesai": 18.58,
+"kata": "minum"
+},
+{
+"mulai": 18.58,
+"selesai": 18.78,
+"kata": "air"
+},
+{
+"mulai": 18.78,
+"selesai": 19.24,
+"kata": "putih,"
+},
+{
+"mulai": 19.82,
+"selesai": 20.42,
+"kata": "lalu"
+},
+{
+"mulai": 20.42,
+"selesai": 20.86,
+"kata": "memaksa"
+},
+{
+"mulai": 20.86,
+"selesai": 21.1,
+"kata": "diri"
+},
+{
+"mulai": 21.1,
+"selesai": 21.24,
+"kata": "untuk"
+},
+{
+"mulai": 21.24,
+"selesai": 21.72,
+"kata": "tidur."
+},
+{
+"mulai": 22.5,
+"selesai": 22.7,
+"kata": "Di"
+},
+{
+"mulai": 22.7,
+"selesai": 22.92,
+"kata": "kota"
+},
+{
+"mulai": 22.92,
+"selesai": 23.3,
+"kata": "ini,"
+},
+{
+"mulai": 24.08,
+"selesai": 24.42,
+"kata": "ga"
+},
+{
+"mulai": 24.42,
+"selesai": 24.62,
+"kata": "ada"
+},
+{
+"mulai": 24.62,
+"selesai": 24.76,
+"kata": "yang"
+},
+{
+"mulai": 24.76,
+"selesai": 25.14,
+"kata": "mengetuk"
+},
+{
+"mulai": 25.14,
+"selesai": 25.46,
+"kata": "pintu"
+},
+{
+"mulai": 25.46,
+"selesai": 25.62,
+"kata": "waktu"
+},
+{
+"mulai": 25.62,
+"selesai": 25.9,
+"kata": "kamu"
+},
+{
+"mulai": 25.9,
+"selesai": 26.26,
+"kata": "sakit."
+},
+{
+"mulai": 27.14,
+"selesai": 27.4,
+"kata": "Ga"
+},
+{
+"mulai": 27.4,
+"selesai": 27.62,
+"kata": "ada"
+},
+{
+"mulai": 27.62,
+"selesai": 27.94,
+"kata": "suara"
+},
+{
+"mulai": 27.94,
+"selesai": 28.18,
+"kata": "dari"
+},
+{
+"mulai": 28.18,
+"selesai": 28.66,
+"kata": "dapur"
+},
+{
+"mulai": 28.66,
+"selesai": 28.9,
+"kata": "waktu"
+},
+{
+"mulai": 28.9,
+"selesai": 29.18,
+"kata": "kamu"
+},
+{
+"mulai": 29.18,
+"selesai": 29.6,
+"kata": "bangun."
+},
+{
+"mulai": 30.54,
+"selesai": 30.92,
+"kata": "Cuma"
+},
+{
+"mulai": 30.92,
+"selesai": 31.1,
+"kata": "ada"
+},
+{
+"mulai": 31.1,
+"selesai": 31.38,
+"kata": "kamar"
+},
+{
+"mulai": 31.38,
+"selesai": 31.9,
+"kata": "kecil,"
+},
+{
+"mulai": 32.46,
+"selesai": 32.98,
+"kata": "dan"
+},
+{
+"mulai": 32.98,
+"selesai": 33.36,
+"kata": "kamu"
+},
+{
+"mulai": 33.36,
+"selesai": 34.4,
+"kata": "yang"
+},
+{
+"mulai": 34.4,
+"selesai": 34.76,
+"kata": "belajar"
+},
+{
+"mulai": 34.76,
+"selesai": 35.08,
+"kata": "kuat"
+},
+{
+"mulai": 35.08,
+"selesai": 35.6,
+"kata": "senirian."
+},
+{
+"mulai": 36.18,
+"selesai": 36.92,
+"kata": "Dulu"
+},
+{
+"mulai": 36.92,
+"selesai": 37.64,
+"kata": "kamu"
+},
+{
+"mulai": 37.64,
+"selesai": 37.92,
+"kata": "ingin"
+},
+{
+"mulai": 37.92,
+"selesai": 38.14,
+"kata": "cepat"
+},
+{
+"mulai": 38.14,
+"selesai": 38.36,
+"kata": "-cepat"
+},
+{
+"mulai": 38.36,
+"selesai": 38.66,
+"kata": "pergi"
+},
+{
+"mulai": 38.66,
+"selesai": 38.92,
+"kata": "dari"
+},
+{
+"mulai": 38.92,
+"selesai": 39.18,
+"kata": "rumah."
+},
+{
+"mulai": 40.18,
+"selesai": 40.94,
+"kata": "Sekarang"
+},
+{
+"mulai": 40.94,
+"selesai": 41.66,
+"kata": "kamu"
+},
+{
+"mulai": 41.66,
+"selesai": 41.9,
+"kata": "rela"
+},
+{
+"mulai": 41.9,
+"selesai": 42.36,
+"kata": "menukar"
+},
+{
+"mulai": 42.36,
+"selesai": 42.58,
+"kata": "apa"
+},
+{
+"mulai": 42.58,
+"selesai": 42.96,
+"kata": "saja,"
+},
+{
+"mulai": 43.72,
+"selesai": 43.98,
+"kata": "demi"
+},
+{
+"mulai": 43.98,
+"selesai": 44.36,
+"kata": "satu"
+},
+{
+"mulai": 44.36,
+"selesai": 44.62,
+"kata": "sore"
+},
+{
+"mulai": 44.62,
+"selesai": 45.04,
+"kata": "biasa"
+},
+{
+"mulai": 45.04,
+"selesai": 45.22,
+"kata": "di"
+},
+{
+"mulai": 45.22,
+"selesai": 45.48,
+"kata": "sana."
+},
+{
+"mulai": 46.34,
+"selesai": 46.78,
+"kata": "Dan"
+},
+{
+"mulai": 46.78,
+"selesai": 47.4,
+"kata": "yang"
+},
+{
+"mulai": 47.4,
+"selesai": 47.7,
+"kata": "paling"
+},
+{
+"mulai": 47.7,
+"selesai": 48.26,
+"kata": "menakutkan"
+},
+{
+"mulai": 48.26,
+"selesai": 48.5,
+"kata": "bukan"
+},
+{
+"mulai": 48.5,
+"selesai": 49.1,
+"kata": "rindunya."
+},
+{
+"mulai": 49.8,
+"selesai": 50.32,
+"kata": "Tapi"
+},
+{
+"mulai": 50.32,
+"selesai": 50.66,
+"kata": "setiap"
+},
+{
+"mulai": 50.66,
+"selesai": 50.82,
+"kata": "kali"
+},
+{
+"mulai": 50.82,
+"selesai": 51.08,
+"kata": "kamu"
+},
+{
+"mulai": 51.08,
+"selesai": 51.56,
+"kata": "pulang,"
+},
+{
+"mulai": 52.0,
+"selesai": 52.48,
+"kata": "selalu"
+},
+{
+"mulai": 52.48,
+"selesai": 52.66,
+"kata": "ada"
+},
+{
+"mulai": 52.66,
+"selesai": 52.78,
+"kata": "yang"
+},
+{
+"mulai": 52.78,
+"selesai": 53.24,
+"kata": "berubah."
+},
+{
+"mulai": 53.98,
+"selesai": 54.42,
+"kata": "Rambut"
+},
+{
+"mulai": 54.42,
+"selesai": 54.56,
+"kata": "yang"
+},
+{
+"mulai": 54.56,
+"selesai": 54.82,
+"kata": "makin"
+},
+{
+"mulai": 54.82,
+"selesai": 55.26,
+"kata": "putih,"
+},
+{
+"mulai": 56.18,
+"selesai": 56.56,
+"kata": "langkah"
+},
+{
+"mulai": 56.56,
+"selesai": 56.76,
+"kata": "yang"
+},
+{
+"mulai": 56.76,
+"selesai": 57.04,
+"kata": "makin"
+},
+{
+"mulai": 57.04,
+"selesai": 57.38,
+"kata": "pelan."
+},
+{
+"mulai": 58.38,
+"selesai": 58.84,
+"kata": "Atau"
+},
+{
+"mulai": 58.84,
+"selesai": 59.52,
+"kata": "satu"
+},
+{
+"mulai": 59.52,
+"selesai": 60.04,
+"kata": "kursi"
+},
+{
+"mulai": 60.04,
+"selesai": 60.94,
+"kata": "yang"
+},
+{
+"mulai": 60.94,
+"selesai": 61.24,
+"kata": "sekarang"
+},
+{
+"mulai": 61.24,
+"selesai": 61.68,
+"kata": "kosong."
+},
+{
+"mulai": 63.29,
+"selesai": 63.98,
+"kata": "Kamu"
+},
+{
+"mulai": 63.98,
+"selesai": 64.22,
+"kata": "sedang"
+},
+{
+"mulai": 64.22,
+"selesai": 64.64,
+"kata": "mengejar"
+},
+{
+"mulai": 64.64,
+"selesai": 64.82,
+"kata": "masa"
+},
+{
+"mulai": 64.82,
+"selesai": 65.28,
+"kata": "depan,"
+},
+{
+"mulai": 65.96,
+"selesai": 66.46,
+"kata": "sebentar"
+},
+{
+"mulai": 66.46,
+"selesai": 67.06,
+"kata": "waktu"
+},
+{
+"mulai": 67.06,
+"selesai": 68.32,
+"kata": "diam"
+},
+{
+"mulai": 68.32,
+"selesai": 68.58,
+"kata": "-diam"
+},
+{
+"mulai": 68.58,
+"selesai": 69.0,
+"kata": "mengambil"
+},
+{
+"mulai": 69.0,
+"selesai": 69.26,
+"kata": "rumah"
+},
+{
+"mulai": 69.26,
+"selesai": 69.46,
+"kata": "yang"
+},
+{
+"mulai": 69.46,
+"selesai": 69.7,
+"kata": "kamu"
+},
+{
+"mulai": 69.7,
+"selesai": 70.1,
+"kata": "kenal."
+},
+{
+"mulai": 70.8,
+"selesai": 71.22,
+"kata": "Kamu"
+},
+{
+"mulai": 71.22,
+"selesai": 71.4,
+"kata": "tahu,"
+},
+{
+"mulai": 72.34,
+"selesai": 72.66,
+"kata": "waktu"
+},
+{
+"mulai": 72.66,
+"selesai": 72.94,
+"kata": "kamu"
+},
+{
+"mulai": 72.94,
+"selesai": 73.26,
+"kata": "bilang,"
+},
+{
+"mulai": 73.4,
+"selesai": 73.58,
+"kata": "aku"
+},
+{
+"mulai": 73.58,
+"selesai": 73.74,
+"kata": "baik"
+},
+{
+"mulai": 73.74,
+"selesai": 73.96,
+"kata": "-baik"
+},
+{
+"mulai": 73.96,
+"selesai": 74.3,
+"kata": "aja,"
+},
+{
+"mulai": 75.04,
+"selesai": 75.32,
+"kata": "mereka"
+},
+{
+"mulai": 75.32,
+"selesai": 75.9,
+"kata": "menjawab,"
+},
+{
+"mulai": 76.3,
+"selesai": 76.52,
+"kata": "kami"
+},
+{
+"mulai": 76.52,
+"selesai": 76.88,
+"kata": "juga."
+},
+{
+"mulai": 77.72,
+"selesai": 78.08,
+"kata": "Mereka"
+},
+{
+"mulai": 78.08,
+"selesai": 78.28,
+"kata": "juga"
+},
+{
+"mulai": 78.28,
+"selesai": 78.74,
+"kata": "bohong,"
+},
+{
+"mulai": 80.9,
+"selesai": 81.3,
+"kata": "kalian"
+},
+{
+"mulai": 81.3,
+"selesai": 81.62,
+"kata": "saling"
+},
+{
+"mulai": 81.62,
+"selesai": 82.18,
+"kata": "menyembunyikan"
+},
+{
+"mulai": 82.18,
+"selesai": 82.38,
+"kata": "air"
+},
+{
+"mulai": 82.38,
+"selesai": 82.74,
+"kata": "mata"
+},
+{
+"mulai": 82.74,
+"selesai": 83.86,
+"kata": "karena"
+},
+{
+"mulai": 83.86,
+"selesai": 84.22,
+"kata": "saling"
+},
+{
+"mulai": 84.22,
+"selesai": 84.64,
+"kata": "sayang."
+},
+{
+"mulai": 84.64,
+"selesai": 85.22,
+"kata": "Dan"
+},
+{
+"mulai": 85.22,
+"selesai": 86.22,
+"kata": "kalau"
+},
+{
+"mulai": 86.22,
+"selesai": 86.5,
+"kata": "orang"
+},
+{
+"mulai": 86.5,
+"selesai": 86.66,
+"kata": "yang"
+},
+{
+"mulai": 86.66,
+"selesai": 87.06,
+"kata": "paling"
+},
+{
+"mulai": 87.06,
+"selesai": 87.32,
+"kata": "kamu"
+},
+{
+"mulai": 87.32,
+"selesai": 87.76,
+"kata": "rindukan,"
+},
+{
+"mulai": 88.14,
+"selesai": 88.58,
+"kata": "udah"
+},
+{
+"mulai": 88.58,
+"selesai": 88.74,
+"kata": "gak"
+},
+{
+"mulai": 88.74,
+"selesai": 88.94,
+"kata": "bisa"
+},
+{
+"mulai": 88.94,
+"selesai": 89.16,
+"kata": "kamu"
+},
+{
+"mulai": 89.16,
+"selesai": 89.42,
+"kata": "telefon"
+},
+{
+"mulai": 89.42,
+"selesai": 89.86,
+"kata": "lagi."
+},
+{
+"mulai": 91.67,
+"selesai": 92.16,
+"kata": "Rindumu"
+},
+{
+"mulai": 92.16,
+"selesai": 92.4,
+"kata": "gak"
+},
+{
+"mulai": 92.4,
+"selesai": 92.88,
+"kata": "siasia."
+},
+{
+"mulai": 93.8,
+"selesai": 94.28,
+"kata": "Caramu"
+},
+{
+"mulai": 94.28,
+"selesai": 94.64,
+"kata": "bertahan"
+},
+{
+"mulai": 94.64,
+"selesai": 94.94,
+"kata": "hari"
+},
+{
+"mulai": 94.94,
+"selesai": 95.28,
+"kata": "ini,"
+},
+{
+"mulai": 95.82,
+"selesai": 96.2,
+"kata": "adalah"
+},
+{
+"mulai": 96.2,
+"selesai": 96.66,
+"kata": "bagian"
+},
+{
+"mulai": 96.66,
+"selesai": 96.86,
+"kata": "dari"
+},
+{
+"mulai": 96.86,
+"selesai": 97.18,
+"kata": "mereka"
+},
+{
+"mulai": 97.18,
+"selesai": 97.4,
+"kata": "yang"
+},
+{
+"mulai": 97.4,
+"selesai": 97.7,
+"kata": "masih"
+},
+{
+"mulai": 97.7,
+"selesai": 98.0,
+"kata": "hidup"
+},
+{
+"mulai": 98.0,
+"selesai": 98.14,
+"kata": "di"
+},
+{
+"mulai": 98.14,
+"selesai": 98.32,
+"kata": "dalam"
+},
+{
+"mulai": 98.32,
+"selesai": 98.68,
+"kata": "kamu."
+},
+{
+"mulai": 100.4,
+"selesai": 100.78,
+"kata": "Dengar"
+},
+{
+"mulai": 100.78,
+"selesai": 101.0,
+"kata": "ya,"
+},
+{
+"mulai": 101.78,
+"selesai": 102.02,
+"kata": "kamu"
+},
+{
+"mulai": 102.02,
+"selesai": 102.2,
+"kata": "gak"
+},
+{
+"mulai": 102.2,
+"selesai": 102.52,
+"kata": "lemah"
+},
+{
+"mulai": 102.52,
+"selesai": 102.76,
+"kata": "karena"
+},
+{
+"mulai": 102.76,
+"selesai": 103.16,
+"kata": "rindu."
+},
+{
+"mulai": 103.84,
+"selesai": 104.38,
+"kata": "Rindu"
+},
+{
+"mulai": 104.38,
+"selesai": 104.52,
+"kata": "itu"
+},
+{
+"mulai": 104.52,
+"selesai": 104.96,
+"kata": "tanda,"
+},
+{
+"mulai": 105.68,
+"selesai": 105.96,
+"kata": "kamu"
+},
+{
+"mulai": 105.96,
+"selesai": 106.22,
+"kata": "pernah"
+},
+{
+"mulai": 106.22,
+"selesai": 106.48,
+"kata": "punya"
+},
+{
+"mulai": 106.48,
+"selesai": 106.84,
+"kata": "tempat"
+},
+{
+"mulai": 106.84,
+"selesai": 106.98,
+"kata": "yang"
+},
+{
+"mulai": 106.98,
+"selesai": 107.38,
+"kata": "hangat."
+},
+{
+"mulai": 108.18,
+"selesai": 108.72,
+"kata": "Jadi,"
+},
+{
+"mulai": 109.4,
+"selesai": 109.86,
+"kata": "bertahanlah"
+},
+{
+"mulai": 109.86,
+"selesai": 110.12,
+"kata": "sedikit"
+},
+{
+"mulai": 110.12,
+"selesai": 110.46,
+"kata": "lagi."
+},
+{
+"mulai": 111.3,
+"selesai": 111.6,
+"kata": "Makan"
+},
+{
+"mulai": 111.6,
+"selesai": 111.78,
+"kata": "yang"
+},
+{
+"mulai": 111.78,
+"selesai": 112.26,
+"kata": "benar,"
+},
+{
+"mulai": 113.0,
+"selesai": 113.42,
+"kata": "istirahat"
+},
+{
+"mulai": 113.42,
+"selesai": 113.56,
+"kata": "yang"
+},
+{
+"mulai": 113.56,
+"selesai": 113.98,
+"kata": "cukup."
+},
+{
+"mulai": 113.98,
+"selesai": 114.94,
+"kata": "Dan"
+},
+{
+"mulai": 114.94,
+"selesai": 115.18,
+"kata": "kalau"
+},
+{
+"mulai": 115.18,
+"selesai": 115.46,
+"kata": "masih"
+},
+{
+"mulai": 115.46,
+"selesai": 115.72,
+"kata": "ada"
+},
+{
+"mulai": 115.72,
+"selesai": 115.9,
+"kata": "yang"
+},
+{
+"mulai": 115.9,
+"selesai": 116.08,
+"kata": "bisa"
+},
+{
+"mulai": 116.08,
+"selesai": 116.34,
+"kata": "kamu"
+},
+{
+"mulai": 116.34,
+"selesai": 116.74,
+"kata": "hubungi"
+},
+{
+"mulai": 116.74,
+"selesai": 117.02,
+"kata": "malam"
+},
+{
+"mulai": 117.02,
+"selesai": 117.26,
+"kata": "ini,"
+},
+{
+"mulai": 117.72,
+"selesai": 118.34,
+"kata": "bilang"
+},
+{
+"mulai": 118.34,
+"selesai": 118.66,
+"kata": "aja,"
+},
+{
+"mulai": 119.44,
+"selesai": 119.78,
+"kata": "aku"
+},
+{
+"mulai": 119.78,
+"selesai": 120.1,
+"kata": "kangen."
+},
+{
+"mulai": 121.96,
+"selesai": 122.74,
+"kata": "Kamu"
+},
+{
+"mulai": 122.74,
+"selesai": 123.0,
+"kata": "pergi"
+},
+{
+"mulai": 123.0,
+"selesai": 123.44,
+"kata": "sejauh"
+},
+{
+"mulai": 123.44,
+"selesai": 123.76,
+"kata": "ini,"
+},
+{
+"mulai": 124.18,
+"selesai": 124.76,
+"kata": "bukan"
+},
+{
+"mulai": 124.76,
+"selesai": 125.06,
+"kata": "untuk"
+},
+{
+"mulai": 125.06,
+"selesai": 125.5,
+"kata": "melupakan"
+},
+{
+"mulai": 125.5,
+"selesai": 125.9,
+"kata": "rumah."
+},
+{
+"mulai": 127.36,
+"selesai": 128.08,
+"kata": "Kamu"
+},
+{
+"mulai": 128.08,
+"selesai": 128.56,
+"kata": "pergi,"
+},
+{
+"mulai": 129.12,
+"selesai": 129.72,
+"kata": "supaya"
+},
+{
+"mulai": 129.72,
+"selesai": 129.96,
+"kata": "suatu"
+},
+{
+"mulai": 129.96,
+"selesai": 130.42,
+"kata": "hari,"
+},
+{
+"mulai": 131.16,
+"selesai": 131.44,
+"kata": "kamu"
+},
+{
+"mulai": 131.44,
+"selesai": 131.66,
+"kata": "bisa"
+},
+{
+"mulai": 131.66,
+"selesai": 132.1,
+"kata": "pulang"
+},
+{
+"mulai": 132.1,
+"selesai": 132.32,
+"kata": "dengan"
+},
+{
+"mulai": 132.32,
+"selesai": 132.76,
+"kata": "bangga."
+},
+{
+"mulai": 134.24,
+"selesai": 134.74,
+"kata": "Dan"
+},
+{
+"mulai": 134.74,
+"selesai": 135.66,
+"kata": "sampai"
+},
+{
+"mulai": 135.66,
+"selesai": 135.94,
+"kata": "hari"
+},
+{
+"mulai": 135.94,
+"selesai": 136.1,
+"kata": "itu"
+},
+{
+"mulai": 136.1,
+"selesai": 136.76,
+"kata": "datang,"
+},
+{
+"mulai": 137.6,
+"selesai": 138.1,
+"kata": "jadilah"
+},
+{
+"mulai": 138.1,
+"selesai": 138.34,
+"kata": "rumah"
+},
+{
+"mulai": 138.34,
+"selesai": 138.6,
+"kata": "untuk"
+},
+{
+"mulai": 138.6,
+"selesai": 138.94,
+"kata": "dirimu"
+},
+{
+"mulai": 138.94,
+"selesai": 139.2,
+"kata": "sendiri."
+},
+{
+"mulai": 141.63,
+"selesai": 142.04,
+"kata": "Peluk"
+},
+{
+"mulai": 142.04,
+"selesai": 142.42,
+"kata": "dirimu"
+},
+{
+"mulai": 142.42,
+"selesai": 142.62,
+"kata": "pelan"
+},
+{
+"mulai": 142.62,
+"selesai": 142.94,
+"kata": "-pelan"
+},
+{
+"mulai": 142.94,
+"selesai": 143.06,
+"kata": "ya."
+}
+]

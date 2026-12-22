@@ -1,0 +1,27 @@
+Suara suasana halus, gaya video "Cuma Kamu yang Membaca Semuanya" (detik | suara | kejadian di gambar)
+0.0-10.6 | hujan di jendela | kamar kos malam
+10.6-15.2 | gumaman keluarga teredam | keluarga di dalam layar telepon
+15.2-22.3 | hujan | kembali ke kamar gelap
+22.3-36.0 | kota malam, mobil lewat, hujan | kota besar dari jendela
+23.4 | guntur jauh yang pelan | kilat lembut di langit
+36.3 | hembusan angin, kertas (36.6, 37.4) | berlari pergi dari rumah
+38.0-40.4 | gemuruh kereta, gumaman stasiun | kereta berangkat
+40.4-46.0 | gumaman hangat, kicau burung | sore biasa di rumah
+46.0-63.2 | angin pelan, kertas (51.2, 52.6) | pulang dari tahun ke tahun
+60.9-63.0 | hampir hening | kursi kosong
+63.8 | hembusan | berlari ke masa depan
+64.2-69.5 | kertas makin ramai (66.4, 67.2, 67.9, 68.5, 69.0, 69.5) | rumah terkelupas seperti kertas
+70.6-84.5 | hujan, gumaman telepon 72.3-77.2 | dua kamar dalam satu telepon
+84.5 | hembusan + kertas | dinding retak jadi cahaya
+84.5-100.2 | angin malam | langit berbintang
+97.6, 98.8 | detak jantung halus | hati menyala
+100.3 | hembusan besar, kertas 100.4-106.1 | cahaya hangat, kenangan membentuk rumah
+108.2-121.6 | kota jauh, hujan tipis | makan hangat, selimut, membuka HP
+119.9 | hembusan + kertas (119.8, 120.3, 120.9) | pesan "aku kangen" terbang jadi burung cahaya
+121.8-131.5 | gemuruh kereta | perjalanan pulang
+127.0-149.0 | kicau burung | fajar
+128.6-133.0 | kepakan sayap | burung melintas
+132.4-134.4 | gumaman hangat | keluarga menyambut di pintu
+133.8 | hembusan | kembali ke kamar kecil
+143.2, 144.4, 145.6 | detak jantung halus | memeluk diri
+146.4-148.0 | kertas | kelopak dan cahaya naik
